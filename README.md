@@ -1,0 +1,5 @@
+- Employee Name
+- Email
+- Employee ID
+- Department
+- Submit Button
